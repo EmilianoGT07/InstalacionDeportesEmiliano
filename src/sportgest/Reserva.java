@@ -80,6 +80,7 @@ private static final DateTimeFormatter FORMATO_FECHA = DateTimeFormatter.ofPatte
     }
 
     // Métodos de cadenas (Fase 6)
+    
     public boolean buscarCliente(String texto) {
         if (texto == null || nombreCliente == null) {
             return false;

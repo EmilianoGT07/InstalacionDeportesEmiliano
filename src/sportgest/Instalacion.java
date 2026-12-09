@@ -21,6 +21,7 @@ public class Instalacion {
     private boolean disponible;
 
     // Constructor con disponibilidad por defecto
+    
     public Instalacion(String nombre, String tipo, double precioHora) {
         this(nombre, tipo, precioHora, true);
     }

@@ -11,6 +11,7 @@ public class utilidadesFecha {
     public static boolean esFechaPosteriorActual(LocalDate fecha) {
         return fecha != null && fecha.isAfter(LocalDate.now());
     }
+    
 
     public static long diasFaltan(LocalDate fecha) {
         if (fecha == null) {
